@@ -223,7 +223,7 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prajin19&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&bg_color=0b0221&hide_border=true&ring=FF2BD6&fire=FCEE0A&currStreakLabel=00F0FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=FF2BD6" alt="GitHub streak"/>
+<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&background=0B0221&hide_border=true&ring=FF2BD6&fire=FCEE0A&currStreakLabel=00F0FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=FF2BD6" alt="GitHub streak"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://leetcode-stats-six.vercel.app/api?username=Prajin19&theme=dark" alt="LeetCode stats"/></a>
 
