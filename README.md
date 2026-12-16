@@ -3,13 +3,13 @@
 <img src="./assets/banner.svg" width="100%" alt="Prajin S: full-stack developer, AI and ML student"/>
 
 <a href="https://github.com/Prajin19">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=257DE0&center=true&vCenter=true&width=680&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=FCEE0A&center=true&vCenter=true&width=680&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro"/>
 </a>
 
 <p>
-<a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-384_solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-<a href="#-what-i-know"><img src="https://img.shields.io/badge/Lab_repos-224-257de0?style=for-the-badge&logo=github&logoColor=white" alt="Lab repos"/></a>
-<img src="https://komarev.com/ghpvc/?username=Prajin19&style=for-the-badge&color=00b894&label=Profile+views" alt="Profile views"/>
+<a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-384_solved-FCEE0A?style=for-the-badge&logo=leetcode&logoColor=FCEE0A&labelColor=0B0221" alt="LeetCode"/></a>
+<a href="#-what-i-know"><img src="https://img.shields.io/badge/Lab_repos-224-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0B0221" alt="Lab repos"/></a>
+<img src="https://komarev.com/ghpvc/?username=Prajin19&style=for-the-badge&color=FF2BD6&label=Profile+views" alt="Profile views"/>
 </p>
 <!-- Add your links here, for example:
 <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -30,10 +30,10 @@
 
 <div align="center">
 
-<a href="https://github.com/Prajin19/SEO-Analysis-Tool"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=SEO-Analysis-Tool&theme=transparent&hide_border=true&title_color=257de0&icon_color=257de0&text_color=8b949e&description_lines_count=3" alt="SEO-Analysis-Tool"/></a>
-<a href="https://github.com/Prajin19/Project-Management-System"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Project-Management-System&theme=transparent&hide_border=true&title_color=257de0&icon_color=257de0&text_color=8b949e&description_lines_count=3" alt="Project-Management-System"/></a>
-<a href="https://github.com/Prajin19/Fetchwave"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Fetchwave&theme=transparent&hide_border=true&title_color=257de0&icon_color=257de0&text_color=8b949e&description_lines_count=3" alt="Fetchwave"/></a>
-<a href="https://github.com/Prajin19/YOLO-COCO-Visual-Search"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=YOLO-COCO-Visual-Search&theme=transparent&hide_border=true&title_color=257de0&icon_color=257de0&text_color=8b949e&description_lines_count=3" alt="YOLO-COCO-Visual-Search"/></a>
+<a href="https://github.com/Prajin19/SEO-Analysis-Tool"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=SEO-Analysis-Tool&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="SEO-Analysis-Tool"/></a>
+<a href="https://github.com/Prajin19/Project-Management-System"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Project-Management-System&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="Project-Management-System"/></a>
+<a href="https://github.com/Prajin19/Fetchwave"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Fetchwave&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="Fetchwave"/></a>
+<a href="https://github.com/Prajin19/YOLO-COCO-Visual-Search"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=YOLO-COCO-Visual-Search&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="YOLO-COCO-Visual-Search"/></a>
 
 </div>
 
@@ -224,8 +224,8 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prajin19&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=257de0&icon_color=257de0&text_color=8b949e" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&theme=transparent&hide_border=true&ring=257DE0&fire=00B894&currStreakLabel=257DE0&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="GitHub streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prajin19&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e" alt="GitHub stats"/>
+<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&theme=transparent&hide_border=true&ring=FF2BD6&fire=FCEE0A&currStreakLabel=00F0FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="GitHub streak"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://leetcode-stats-six.vercel.app/api?username=Prajin19&theme=dark" alt="LeetCode stats"/></a>
 
@@ -238,4 +238,4 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b894,50:257de0,100:0f4a96&height=110&section=footer" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
