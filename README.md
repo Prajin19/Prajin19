@@ -49,7 +49,7 @@
 
 My forks are my lab record: each one holds my own solution and write-up for a course experiment. Here is what they cover.
 
-<img src="./assets/skills-dark.svg" width="100%" alt="Bar chart of 224 lab repositories by subject area"/>
+<img src="./assets/skills-dark-v2.svg" width="100%" alt="Bar chart of 224 lab repositories by subject area"/>
 
 <sub>👇 Click a topic to see what I practiced and open the repos.</sub>
 
@@ -229,7 +229,7 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
 
 **Problem solving:** [Java DSA Solutions](https://github.com/Prajin19/java-dsa-solutions) (321 problems) · [LeetCode SQL Solutions](https://github.com/Prajin19/leetcode-sql-solutions) (52 problems)
 
-<img src="https://raw.githubusercontent.com/Prajin19/Prajin19/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/Prajin19/Prajin19/output/github-snake-neon.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 
