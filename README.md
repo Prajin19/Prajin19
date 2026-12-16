@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4a96,50:257de0,100:00b894&height=200&section=header&text=Prajin%20S&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20AI%20%26%20ML%20engineer&descAlignY=58&descSize=18" width="100%" alt="Prajin S"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4a96,50:257de0,100:00b894&height=200&section=header&text=Prajin%20S&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20AI%20and%20ML%20student&descAlignY=58&descSize=18" width="100%" alt="Prajin S"/>
 
 <a href="https://github.com/Prajin19">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=257DE0&center=true&vCenter=true&width=680&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro"/>
