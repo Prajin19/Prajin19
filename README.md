@@ -3,12 +3,12 @@
 <img src="./assets/banner.svg" width="100%" alt="Prajin S: full-stack developer, AI and ML student"/>
 
 <a href="https://github.com/Prajin19">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=FCEE0A&center=true&vCenter=true&width=680&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=FCEE0A&background=0B0221&center=true&vCenter=true&width=960&height=48&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro" width="100%"/>
 </a>
 
 <p>
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-384_solved-FCEE0A?style=for-the-badge&logo=leetcode&logoColor=FCEE0A&labelColor=0B0221" alt="LeetCode"/></a>
-<a href="#-what-i-know"><img src="https://img.shields.io/badge/Lab_repos-224-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0B0221" alt="Lab repos"/></a>
+<a href="#knowledge"><img src="https://img.shields.io/badge/Lab_repos-224-00F0FF?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0B0221" alt="Lab repos"/></a>
 <img src="https://komarev.com/ghpvc/?username=Prajin19&style=for-the-badge&color=FF2BD6&label=Profile+views" alt="Profile views"/>
 </p>
 <!-- Add your links here, for example:
@@ -18,22 +18,20 @@
 
 </div>
 
-## 👋 About me
+<a name="about"></a>
+<img src="./assets/h-about.svg" width="100%" alt="About me"/>
 
-- 🎓 Artificial Intelligence & Data Science student
-- 💻 I ship full-stack apps: React and Next.js frontends, Express and Flask APIs, PostgreSQL/MongoDB, Redis job queues, deployed on Vercel and Render
-- 🧠 I train and evaluate models in PyTorch, from CNNs and LSTMs to transfer learning and YOLO object detection
-- 🔬 My coursework spans 224 lab repos: machine learning, CUDA, computer vision, cryptography, networks, compilers and embedded systems
-- 🎯 Open to internships and entry-level software and ML engineering roles
+<img src="./assets/about.svg" width="100%" alt="Artificial Intelligence and Data Science student. I build full-stack apps (React, Next.js, Express, Flask, PostgreSQL, MongoDB, Redis; Vercel and Render) and train deep-learning models in PyTorch. 224 lab repos across ML, CUDA, vision, cryptography, networks, compilers and embedded systems. Open to internships and entry-level software and ML engineering roles."/>
 
-## 🚀 Featured projects
+<a name="projects"></a>
+<img src="./assets/h-projects.svg" width="100%" alt="Featured projects"/>
 
 <div align="center">
 
-<a href="https://github.com/Prajin19/SEO-Analysis-Tool"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=SEO-Analysis-Tool&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="SEO-Analysis-Tool"/></a>
-<a href="https://github.com/Prajin19/Project-Management-System"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Project-Management-System&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="Project-Management-System"/></a>
-<a href="https://github.com/Prajin19/Fetchwave"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Fetchwave&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="Fetchwave"/></a>
-<a href="https://github.com/Prajin19/YOLO-COCO-Visual-Search"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=YOLO-COCO-Visual-Search&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e&description_lines_count=3" alt="YOLO-COCO-Visual-Search"/></a>
+<a href="https://github.com/Prajin19/SEO-Analysis-Tool"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=SEO-Analysis-Tool&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9&description_lines_count=3" alt="SEO-Analysis-Tool"/></a>
+<a href="https://github.com/Prajin19/Project-Management-System"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Project-Management-System&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9&description_lines_count=3" alt="Project-Management-System"/></a>
+<a href="https://github.com/Prajin19/Fetchwave"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=Fetchwave&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9&description_lines_count=3" alt="Fetchwave"/></a>
+<a href="https://github.com/Prajin19/YOLO-COCO-Visual-Search"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=Prajin19&repo=YOLO-COCO-Visual-Search&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9&description_lines_count=3" alt="YOLO-COCO-Visual-Search"/></a>
 
 </div>
 
@@ -46,14 +44,12 @@
 | **[YOLO COCO Visual Search](https://github.com/Prajin19/YOLO-COCO-Visual-Search)** | YOLOv11 object detection and image search by object or visual similarity in Streamlit | [code](https://github.com/Prajin19/YOLO-COCO-Visual-Search) |
 | **[ResNet18 Image Classifier](https://github.com/Prajin19/Image-Classification-using-Resnet18)** | Transfer learning on a pre-trained ResNet18 for cat/dog/panda classification | [code](https://github.com/Prajin19/Image-Classification-using-Resnet18) |
 
-## 🧭 What I know
+<a name="knowledge"></a>
+<img src="./assets/h-knowledge.svg" width="100%" alt="What I know"/>
 
 My forks are my lab record: each one holds my own solution and write-up for a course experiment. Here is what they cover.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-dark.svg"/>
-  <img src="./assets/skills-light.svg" width="100%" alt="Bar chart of 224 lab repositories by subject area"/>
-</picture>
+<img src="./assets/skills-dark.svg" width="100%" alt="Bar chart of 224 lab repositories by subject area"/>
 
 <sub>👇 Click a topic to see what I practiced and open the repos.</sub>
 
@@ -211,7 +207,8 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
 
 </details>
 
-## 🛠️ Tech stack
+<a name="stack"></a>
+<img src="./assets/h-stack.svg" width="100%" alt="Tech stack"/>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,html,css&theme=dark" alt="Languages"/><br/>
@@ -220,21 +217,19 @@ Core Python (functions, files, command-line arguments, word counts) and C lab ex
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vercel,anaconda,arduino,figma&theme=dark" alt="Tools"/>
 </p>
 
-## 📈 Activity
+<a name="activity"></a>
+<img src="./assets/h-activity.svg" width="100%" alt="Activity"/>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prajin19&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=8b949e" alt="GitHub stats"/>
-<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&theme=transparent&hide_border=true&ring=FF2BD6&fire=FCEE0A&currStreakLabel=00F0FF&sideLabels=8B949E&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E" alt="GitHub streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prajin19&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0221&hide_border=true&title_color=00f0ff&icon_color=ff2bd6&text_color=c9d1d9" alt="GitHub stats"/>
+<img height="165" src="https://streak-stats.demolab.com?user=Prajin19&bg_color=0b0221&hide_border=true&ring=FF2BD6&fire=FCEE0A&currStreakLabel=00F0FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=FF2BD6" alt="GitHub streak"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://leetcode-stats-six.vercel.app/api?username=Prajin19&theme=dark" alt="LeetCode stats"/></a>
 
 **Problem solving:** [Java DSA Solutions](https://github.com/Prajin19/java-dsa-solutions) (321 problems) · [LeetCode SQL Solutions](https://github.com/Prajin19/leetcode-sql-solutions) (52 problems)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prajin19/Prajin19/output/github-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/Prajin19/Prajin19/output/github-snake.svg" width="100%" alt="Contribution snake animation"/>
-</picture>
+<img src="https://raw.githubusercontent.com/Prajin19/Prajin19/output/github-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
 
 </div>
 

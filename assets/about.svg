@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="t">
+<title id="t">Prajin S :: Artificial Intelligence &amp; Data Science student Full-stack apps: React / Next.js, Express / Flask, PostgreSQL / MongoDB Redis job queues, deployed on Vercel and Render Deep learning in PyTorch: CNNs, LSTMs, transfer learning, YOLO 224 lab repos: ML, CUDA, vision, cryptography, networks, compilers, embedded Open to internships and entry-level software / ML engineering roles</title>
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".28"/></pattern></defs>
+<style>
+.cur{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+.tw{animation:tw 3s steps(2) infinite}@keyframes tw{50%{opacity:.15}}
+.ln{opacity:0;animation:ln .01s steps(1) forwards}@keyframes ln{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{opacity:1}}
+</style>
+<rect width="960" height="320" fill="#0b0221"/>
+<rect x="8" y="8" width="944" height="304" fill="#12031f" stroke="#ff2bd6" stroke-width="4" shape-rendering="crispEdges"/>
+<rect x="8" y="8" width="944" height="32" fill="#ff2bd6" shape-rendering="crispEdges"/>
+<rect x="24" y="18" width="12" height="12" fill="#0b0221" shape-rendering="crispEdges"/>
+<rect x="44" y="18" width="12" height="12" fill="#0b0221" shape-rendering="crispEdges"/>
+<rect x="64" y="18" width="12" height="12" fill="#0b0221" shape-rendering="crispEdges"/>
+<text x="480" y="30" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#0b0221">prajin@nightcity: ~</text>
+<g class="ln" style="animation-delay:0.00s"><text x="32" y="74" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#ff2bd6">$</tspan><tspan fill="#00f0ff"> whoami</tspan></text></g>
+<g class="ln" style="animation-delay:0.35s"><text x="32" y="100" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#ffffff"> Prajin S :: Artificial Intelligence &amp; Data Science student</tspan></text></g>
+<g class="ln" style="animation-delay:0.70s"><text x="32" y="126" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#ff2bd6">$</tspan><tspan fill="#00f0ff"> cat skills.txt</tspan></text></g>
+<g class="ln" style="animation-delay:1.05s"><text x="32" y="152" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#fcee0a"> Full-stack apps: React / Next.js, Express / Flask, PostgreSQL / MongoDB</tspan></text></g>
+<g class="ln" style="animation-delay:1.40s"><text x="32" y="178" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#fcee0a"> Redis job queues, deployed on Vercel and Render</tspan></text></g>
+<g class="ln" style="animation-delay:1.75s"><text x="32" y="204" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#ff6ad5"> Deep learning in PyTorch: CNNs, LSTMs, transfer learning, YOLO</tspan></text></g>
+<g class="ln" style="animation-delay:2.10s"><text x="32" y="230" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#7df9ff"> 224 lab repos: ML, CUDA, vision, cryptography, networks, compilers, embedded</tspan></text></g>
+<g class="ln" style="animation-delay:2.45s"><text x="32" y="256" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#ff2bd6">$</tspan><tspan fill="#00f0ff"> echo $STATUS</tspan></text></g>
+<g class="ln" style="animation-delay:2.80s"><text x="32" y="282" font-family="Consolas,'Courier New',monospace" font-size="16" xml:space="preserve"><tspan fill="#6b5a8e">></tspan><tspan fill="#3dff8b"> Open to internships and entry-level software / ML engineering roles</tspan></text></g>
+<g class="ln" style="animation-delay:3.15s"><text x="32" y="308" font-family="Consolas,monospace" font-size="16" fill="#ff2bd6">$</text><rect class="cur" x="48" y="294" width="10" height="18" fill="#00f0ff"/></g>
+<rect width="960" height="320" fill="url(#scan)" opacity=".6"/></svg>

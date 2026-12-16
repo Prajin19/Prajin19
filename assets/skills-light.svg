@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="564" viewBox="0 0 820 564" role="img" aria-labelledby="t d" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="868" height="596" viewBox="-24 -16 868 596" role="img" aria-labelledby="t d" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
 <title id="t">Lab repositories by subject area</title>
 <desc id="d">Machine &amp; deep learning: 32; CAD, robotics &amp; 3D printing: 22; Classical &amp; probabilistic AI, NLP: 19; Embedded systems &amp; digital logic: 19; Data science &amp; data mining: 18; Math &amp; numerical methods: 18; Data structures &amp; algorithms: 14; Computer vision &amp; image processing: 13; Web development (Django, HTML/CSS): 12; Computer networks: 10; Cryptography &amp; security: 10; Operating systems &amp; Linux: 8; Compiler design: 7; GPU &amp; CUDA programming: 7; Python &amp; C fundamentals: 7; Software engineering &amp; UML: 7</desc>
 <style>
@@ -7,6 +7,7 @@
 @keyframes grow{to{transform:scaleX(1)}}@keyframes fade{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.bar{animation:none;transform:none}.val,.lbl{animation:none;opacity:1}}
 </style>
+
 <text x="0" y="26" font-size="20" font-weight="600" fill="#191919">Lab repositories by subject area</text>
 <text x="0" y="50" font-size="13" fill="#666666">224 lab and course repositories with my work, grouped by topic</text>
 <line x1="300.0" y1="64" x2="300.0" y2="518" stroke="#e5e5e5" stroke-width="1"/>
