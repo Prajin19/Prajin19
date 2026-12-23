@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Prajin S: full-stack developer, AI and ML student"/>
 
 <a href="https://github.com/Prajin19">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=FCEE0A&background=0B0221&center=true&vCenter=true&width=960&height=48&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;384+LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=FCEE0A&background=0B0221&center=true&vCenter=true&width=960&height=48&lines=I+build+full-stack+web+apps+in+TypeScript+%26+Python;I+train+deep-learning+models+in+PyTorch;400++LeetCode+problems+solved+in+Java+%26+SQL;CUDA+%C2%B7+Computer+vision+%C2%B7+Data+mining+%C2%B7+Cryptography" alt="Typing intro" width="100%"/>
 </a>
 
 <p>
